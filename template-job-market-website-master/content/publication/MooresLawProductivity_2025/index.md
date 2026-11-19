@@ -1,5 +1,5 @@
 ---
-title: "The impact of Moore’s law on productivity slowdown and the labor share"
+title: "Moore or Amdahl: Computing adoption and productivity in US manufacturing"
 authors:
 - admin
 - Neil Thompson

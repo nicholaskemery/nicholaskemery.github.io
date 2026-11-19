@@ -77,3 +77,7 @@ I am a sixth-year Ph.D. candidate in economics at UCLA. I do research in empiric
 **I am on the 2026-2027 academic job market.**
 
 I am affiliated with [MIT FutureTech](https://futuretech.mit.edu/team). I was previously a Global Priorities Fellow at the Forethought Foundation for Global Priorities Research (2022-2023) and a Summer Research Fellow at the Stanford Existential Risks Initiative (2021). My research has been supported by Coefficient Giving and the Institute for Humane Studies. I received my BA in economics and Russian from the University of Pennsylvania in 2018.
+
+**News**
+
+- I will be presenting "Firm in the clouds" at the [SEA Annual Meeting](https://sea.mymeetingsavvy.net/program#session1.A.35) on Nov 21.
