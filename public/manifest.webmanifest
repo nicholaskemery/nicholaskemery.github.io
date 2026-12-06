@@ -5,11 +5,11 @@
   "theme_color": "#2962ff",
   "background_color": "#2962ff",
   "icons": [{
-    "src": "/images/icon_hucdafa986985d9a0991a930ca78ed4f1c_335_192x192_fill_lanczos_center_3.png",
+    "src": "/images/icon_hu52da1d7fdd3a14be86083fde99ced366_300_192x192_fill_lanczos_center_3.png",
     "sizes": "192x192",
     "type": "image/png"
     }, {
-    "src": "/images/icon_hucdafa986985d9a0991a930ca78ed4f1c_335_512x512_fill_lanczos_center_3.png",
+    "src": "/images/icon_hu52da1d7fdd3a14be86083fde99ced366_300_512x512_fill_lanczos_center_3.png",
     "sizes": "512x512",
     "type": "image/png"
      }],
